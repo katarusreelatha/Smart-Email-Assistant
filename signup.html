@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Email Assistant - Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📧 Smart Email Assistant</h1>
+        <p>Create your account</p>
+
+        <div class="email-box">
+            <h2>Sign Up</h2>
+
+            <input type="text" id="signupName"
+                placeholder="Enter Your Name">
+
+            <input type="email" id="signupEmail"
+                placeholder="Enter Email">
+
+            <input type="password" id="signupPassword"
+                placeholder="Create Password">
+
+            <button onclick="signupUser()">Create Account</button>
+
+            <p id="signupMessage"></p>
+
+            <p>Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

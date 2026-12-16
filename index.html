@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Email Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📧 Smart Email Assistant</h1>
+        <p>Your AI-powered Email Manager</p>
+
+        <h3 id="welcomeUser">Welcome!</h3>
+        <p>Manage and analyze your emails easily.</p>
+
+        <button onclick="logoutUser()">Logout</button>
+
+        <div class="email-box">
+            <h3>Enter Your Email</h3>
+
+            <textarea
+                id="email"
+                placeholder="Paste your email here..."
+            ></textarea>
+
+            <button onclick="analyzeEmail()">
+                Analyze Email
+            </button>
+        </div>
+
+        <div class="result">
+            <h2>📊 Email Analysis</h2>
+
+            <p id="category">Category: -</p>
+            <p id="summary">Summary: -</p>
+
+            <h3>Suggested Reply</h3>
+            <p id="reply">Your reply will appear here.</p>
+        </div>
+
+        <div class="result">
+            <h2>📩 Email History</h2>
+
+            <button onclick="loadHistory()">
+                View Email History
+            </button>
+
+            <div id="history">
+                Your email history will appear here.
+            </div>
+        </div>
+
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
